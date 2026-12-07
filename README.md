@@ -1,58 +1,61 @@
-# Thiago Alonso
+# Olá! Sou Thiago Alonso 👋
 
-Analista de QA em transição de carreira, vindo da área de suporte técnico. Atualmente curso Engenharia de Software na UNICSUL e estou construindo minha base em automação de testes, APIs e qualidade de software.
+Sou formado em Análise e Desenvolvimento de Sistemas pela Anhanguera e atualmente curso Engenharia de Software na Universidade Cruzeiro do Sul (UNICSUL).
 
-## Sobre mim
+Tenho experiência profissional na área de Tecnologia da Informação, tendo atuado como Auxiliar de Informática no Atacadão. Durante esse período, trabalhei com suporte técnico, atendimento de chamados e infraestrutura de TI, desenvolvendo habilidades em análise e resolução de problemas.
 
-Trabalhei por cerca de dois anos e meio no suporte técnico do Atacadão São Miguel, lidando com chamados, sistemas internos e resolução de problemas no dia a dia de um CPD. Foi ali que percebi que queria trabalhar com qualidade de software de forma mais direta, e hoje estou migrando para QA enquanto termino a graduação.
+Atualmente, direciono meus estudos e projetos para Quality Assurance (QA), com foco em testes de software manuais e automatizados, testes de APIs e integração contínua. Também tenho interesse em explorar aplicações de Inteligência Artificial nos processos de qualidade de software.
 
-Sou formado em Análise e Desenvolvimento de Sistemas pela Anhanguera e, em paralelo, estudo Java, automação com Cypress e testes de API com Postman. Também tenho interesse em aplicar IA a processos de QA, algo que venho testando em projetos pessoais.
+## Projetos em destaque
 
-## Projetos
+[**qa-serverest-ai**](https://github.com/ThiagoHAlonso/qa-serverest-ai)
 
-**[qa-serverest-ai](https://github.com/ThiagoHAlonso/qa-serverest-ai)**
-Automação de testes sobre a API ServeRest, combinando Postman/Newman e Cypress com uma camada de IA para geração de testes, revisão e análise de falhas, além de pipeline de CI/CD no GitHub Actions.
+Projeto de automação de testes da API ServeRest, integrando Postman/Newman e Cypress. Conta com uma camada de Inteligência Artificial para geração de cenários, revisão de testes e classificação de falhas, além de pipelines de integração contínua com GitHub Actions.
 
-**[sql-exercicios](https://github.com/ThiagoHAlonso/sql-exercicios)**
-Exercícios acadêmicos de SQL e MySQL, reunidos enquanto estudo banco de dados na faculdade.
+[**first-test-E2E**](https://github.com/ThiagoHAlonso/first-test-E2E)
 
-**Automação E2E com Cypress**
-Testes de ponta a ponta sobre o OrangeHRM, cobrindo login, atualização de dados cadastrais e validação de mensagens de erro, com fixtures para separar dados de teste do código.
+Projeto de automação de testes E2E utilizando Cypress e JavaScript na aplicação OrangeHRM. Abrange cenários de login, atualização de dados cadastrais e validação de mensagens de erro, utilizando Page Object Model (POM) e fixtures.
 
-**Testes de API com Postman**
-Validação de endpoints usando a Star Wars API (SWAPI) para praticar testes de API fora do contexto de trabalho.
+[**star_wars_api-postman-collection**](https://github.com/ThiagoHAlonso/star_wars_api-postman-collection)
 
-## Tecnologias
+Coleção de testes de API desenvolvida com Postman para explorar e validar endpoints da Star Wars API (SWAPI).
+
+
+## Tecnologias e ferramentas
 
 **Linguagens e banco de dados**
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,java,mysql" />
-</p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=html,css,js,java,cs,mysql](https://skillicons.dev/icons?i=html,css,js,java,cs,mysql)" /> \</p>
 
 **Testes e versionamento**
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=cypress,postman,git,linux" />
-</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=cypress,postman,git,github,githubactions,linux](https://skillicons.dev/icons?i=cypress,postman,git,github,githubactions,linux)" />
+\</p>
 
 **Ambiente de desenvolvimento**
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=vscode,visualstudio,idea,eclipse" />
-</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=vscode,visualstudio,idea,eclipse](https://skillicons.dev/icons?i=vscode,visualstudio,idea,eclipse)" />
+\</p>
 
 ## Formação e certificações
 
-- Análise e Desenvolvimento de Sistemas, Anhanguera (2025)
-- Engenharia de Software, UNICSUL (em andamento, desde 2026)
-- Postman API Fundamentals (2026)
+- Análise e Desenvolvimento de Sistemas, Anhanguera (2025).
+- Engenharia de Software, Universidade Cruzeiro do Sul (em andamento).
+- Postman API Fundamentals (2026).
+- Git e GitHub, Fundação Getulio Vargas (FGV).
 
 ## Contato
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/thiagohalonso/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" height="40" /></a>
-  <a href="https://instagram.com/thi_alonsw" target="_blank"><img src="https://skillicons.dev/icons?i=instagram" height="40" /></a>
-  <a href="mailto:thiagohenriquealonso@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="40" /></a>
-</p>
-
+\<p align="left">
+&#x20; \<a href="[https://www.linkedin.com/in/thiagohalon/](https://www.linkedin.com/in/thiagohalon/)" target="\_blank">
+&#x20;   \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" height="40" />
+&#x20; \</a>
+&#x20; \<a href="[https://instagram.com/thi_alonsw](https://instagram.com/thi_alonsw)" target="\_blank">
+&#x20;   \<img src="[https://skillicons.dev/icons?i=instagram](https://skillicons.dev/icons?i=instagram)" height="40" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:thiagohenriquealonso\@gmail.com">
+&#x20;   \<img src="[https://skillicons.dev/icons?i=gmail](https://skillicons.dev/icons?i=gmail)" height="40" />
+&#x20; \</a>
+\</p>
