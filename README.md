@@ -1,4 +1,4 @@
-# Olá! Sou Thiago Alonso 👋
+# Olá! Sou Thiago Alonso 👋🏼
 
 Sou formado em Análise e Desenvolvimento de Sistemas pela Anhanguera e atualmente curso Engenharia de Software na Universidade Cruzeiro do Sul (UNICSUL).
 
