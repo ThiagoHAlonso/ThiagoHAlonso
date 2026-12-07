@@ -23,8 +23,6 @@ Coleção de testes de API desenvolvida com Postman para explorar e validar endp
 
 ## Tecnologias e ferramentas
 
-## Tecnologias
-
 **Linguagens e banco de dados**
 
 <p align="left">
@@ -43,29 +41,16 @@ Coleção de testes de API desenvolvida com Postman para explorar e validar endp
   <img src="https://skillicons.dev/icons?i=vscode,visualstudio,idea,eclipse" />
 </p>
 
-**Ambiente de desenvolvimento**
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=vscode,visualstudio,idea,eclipse](https://skillicons.dev/icons?i=vscode,visualstudio,idea,eclipse)" />
-\</p>
-
 ## Formação e certificações
 
-- Análise e Desenvolvimento de Sistemas, Anhanguera (2025).
-- Engenharia de Software, Universidade Cruzeiro do Sul (em andamento).
-- Postman API Fundamentals (2026).
-- Git e GitHub, Fundação Getulio Vargas (FGV).
+- Análise e Desenvolvimento de Sistemas, Anhanguera (2025)
+- Engenharia de Software, UNICSUL (em andamento, desde 2026)
+- Postman API Fundamentals (2026)
 
 ## Contato
 
-\<p align="left">
-&#x20; \<a href="[https://www.linkedin.com/in/thiagohalon/](https://www.linkedin.com/in/thiagohalon/)" target="\_blank">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" height="40" />
-&#x20; \</a>
-&#x20; \<a href="[https://instagram.com/thi_alonsw](https://instagram.com/thi_alonsw)" target="\_blank">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=instagram](https://skillicons.dev/icons?i=instagram)" height="40" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:thiagohenriquealonso\@gmail.com">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=gmail](https://skillicons.dev/icons?i=gmail)" height="40" />
-&#x20; \</a>
-\</p>
+<p align="left">
+  <a href="https://www.linkedin.com/in/thiagohalonso/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" height="40" /></a>
+  <a href="https://instagram.com/thi_alonsw" target="_blank"><img src="https://skillicons.dev/icons?i=instagram" height="40" /></a>
+  <a href="mailto:thiagohenriquealonso@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="40" /></a>
+</p>
