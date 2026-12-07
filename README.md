@@ -23,15 +23,25 @@ Coleção de testes de API desenvolvida com Postman para explorar e validar endp
 
 ## Tecnologias e ferramentas
 
+## Tecnologias
+
 **Linguagens e banco de dados**
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=html,css,js,java,cs,mysql](https://skillicons.dev/icons?i=html,css,js,java,cs,mysql)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,java,mysql" />
+</p>
 
 **Testes e versionamento**
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=cypress,postman,git,github,githubactions,linux](https://skillicons.dev/icons?i=cypress,postman,git,github,githubactions,linux)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cypress,postman,git,linux" />
+</p>
+
+**Ambiente de desenvolvimento**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=vscode,visualstudio,idea,eclipse" />
+</p>
 
 **Ambiente de desenvolvimento**
 
